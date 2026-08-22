@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATI Big Plush</title>
+    <link rel="stylesheet" href="../assets/css/detail.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <!-- Navbar -->
+      <nav
+        class="navbar navbar-expand-lg navbar-dark fixed-top transparent-nav"
+      >
+        <div class="container">
+          <a href="./shop.html"
+            ><img
+              src="https://shop-t1.gg/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/58b927db2fd026ec72d8f4e117571896.svg"
+              alt=""
+          /></a>
+
+          <button
+            class="navbar-toggler"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+          ></button>
+
+          <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="./shop.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Shop</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./login.html">Login</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <script>
+      function Mua(tenSanPham) {
+        alert(
+          "🎉 Bạn đã thanh toán thành công:\n\n" +
+            tenSanPham +
+            "\n\nCảm ơn bạn đã ủng hộ T1 Shop!",
+        );
+      }
+    </script>
+    <script>
+      function Them(tenSanPham) {
+        alert(
+          "🎉 Bạn đã thêm vào giỏ hàng thành công:\n\n" +
+            tenSanPham +
+            "\n\nCảm ơn bạn đã ủng hộ T1 Shop!",
+        );
+      }
+    </script>
+    <!-- The page has two simple columns: picture on the left, product info on the right. -->
+    <main class="product-page">
+      <section class="product-picture">
+        <img
+          src="https://shop-t1.gg/web/product/small/202605/9ac9d24df14d3f89906ab2ca6cbbcc9c.png"
+          alt="2026 International Jacket"
+        />
+      </section>
+
+      <section class="product-info">
+        <div class="title-row">
+          <h1>2026 International Jacket</h1>
+          <span class="icons">♡ </span>
+        </div>
+
+        <h2>159,000₩</h2>
+
+        <div class="line"></div>
+
+        <div class="option-row">
+          <span>2026 International Jacket</span>
+          <div class="quantity">
+            <button>-</button>
+            <span>1</span>
+            <button>+</button>
+          </div>
+          <strong>159,000₩</strong>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="total-row">
+          <strong>TOTAL</strong>
+          <b>159,000₩</b>
+        </div>
+
+        <div class="buttons">
+          <button onclick="Mua('2026 International Jacket')" class="buy-button">
+            Buy now
+          </button>
+          <button
+            onclick="Them('2026 International Jacket')"
+            class="cart-button"
+          >
+            Add to cart
+          </button>
+        </div>
+
+        <!-- These buttons are only examples. They do not connect to payment services. -->
+        <div class="payment-box">
+          <p>Easy payment</p>
+          <button>Pay</button>
+          <button>kakao pay</button>
+        </div>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-logo" href="./shop.html" aria-label="T1 home">
+        <img
+          src="https://shop-t1.gg/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/58b927db2fd026ec72d8f4e117571896.svg"
+          alt="T1"
+        />
+      </a>
+
+      <nav class="footer-menu" aria-label="Community">
+        <h2>&#52964;&#48036;&#45768;&#54000;</h2>
+        <a href="https://shop-t1.gg/board/notice/1">NOTICE</a>
+        <a href="https://shop-t1.gg/board/review/list_photo.html">REVIEW</a>
+        <a href="https://shop-t1.gg/board/faq/3">FAQ</a>
+        <a href="https://shop-t1.gg/board/gallery/list.html?board_no=8"
+          >EVENT</a
+        >
+      </nav>
+
+      <nav class="footer-menu footer-policy" aria-label="Policies">
+        <a href="https://shop-t1.gg/member/mall_agreement.html"
+          >&#51060;&#50857;&#50557;&#44288;</a
+        >
+        <a href="https://shop-t1.gg/member/privacy.html"
+          >&#44060;&#51064;&#51221;&#48372;&#52376;&#47532;&#48169;&#52840;</a
+        >
+      </nav>
+
+      <section class="footer-social" aria-label="Social media">
+        <h2>SOCIAL MEDIA</h2>
+        <div>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="X">X</a>
+          <a href="#" aria-label="Instagram">◎</a>
+        </div>
+      </section>
+    </div>
+  </footer>
+  </body>
+</html>

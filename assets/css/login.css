@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+#main {
+  /* background-color: blueviolet; */
+  background-image: url("https://en.shop-t1.gg/ado/images/uniform_main_image04.jpeg?v=2");
+  background-color: #292e38;
+  padding: 20px 0;
+  background-size: 100%;
+  /* background-repeat: no-repeat; */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#form {
+  width: 400px;
+  height: 400px;
+  background-color: rgba(0, 0, 0, 0.397);
+  filter: blur(0px);
+  border-radius: 8px;
+  border: solid 4px rgba(156, 138, 138, 0.219);
+  color: white;
+  padding: 20px;
+  box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+}
+#form a {
+  text-align: center;
+  text-decoration: none;
+  color: red;
+}
+
+#form h1 {
+  text-align: center;
+  padding: 10px;
+}
+
+.infor {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.infor input {
+  background-color: rgba(0, 0, 0, 0.397);
+  border-radius: 8px;
+  border: solid 4px rgba(156, 138, 138, 0.219);
+  height: 38px;
+  color: white;
+}
+
+.infor input:focus {
+  border: solid 1px rgba(116, 7, 7, 0.774);
+}
+
+.checkbox a {
+  color: red;
+}
+
+.btn {
+  margin: 5px 120px;
+  background-color: rgb(147, 198, 241);
+  border-radius: 8px;
+  border: solid 2px rgba(0, 0, 0, 0.74);
+  box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+  padding: 10px 20px;
+}

@@ -1,0 +1,271 @@
+/* Basic reset: remove the browser's default spacing. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  color: #111;
+}
+
+nav {
+  height: 50px;
+}
+
+.transparent-nav {
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+@media (min-width: 1400px) {
+  .container,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl,
+  .container-xxl {
+    max-width: 1830px;
+  }
+}
+
+/* Put the image and information next to each other. */
+.product-page {
+  flex: 1;
+  display: flex;
+  gap: 90px;
+  max-width: 1040px;
+  margin: 48px auto;
+  margin-top: 100px;
+  padding: 0 24px;
+}
+
+.product-picture {
+  width: 55%;
+  background: #f6f6f6;
+}
+
+.product-picture img {
+  display: block;
+  width: 100%;
+  height: 730px;
+  object-fit: contain;
+}
+
+.product-info {
+  width: 45%;
+  padding-top: 2px;
+}
+
+.title-row,
+.option-row,
+.total-row,
+.buttons {
+  display: flex;
+  align-items: center;
+}
+
+.title-row {
+  justify-content: space-between;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+h2 {
+  margin: 28px 0 22px;
+  font-size: 22px;
+}
+
+.icons {
+  font-size: 23px;
+}
+
+.line {
+  height: 1px;
+  background: #ddd;
+}
+
+.option-row {
+  min-height: 64px;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.quantity {
+  display: flex;
+  border: 1px solid #ddd;
+}
+
+.quantity button,
+.quantity span {
+  width: 30px;
+  height: 27px;
+  border: 0;
+  background: white;
+  text-align: center;
+  line-height: 27px;
+}
+
+.quantity span {
+  border-left: 1px solid #ddd;
+  border-right: 1px solid #ddd;
+}
+
+.total-row {
+  justify-content: space-between;
+  padding: 22px 0;
+  font-size: 18px;
+}
+
+.total-row b {
+  font-size: 22px;
+}
+
+.buttons {
+  gap: 5px;
+}
+
+.buttons button {
+  width: 50%;
+  padding: 16px 8px;
+  border: 1px solid #111;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.buy-button {
+  color: white;
+  background: #111;
+}
+
+.cart-button {
+  background: white;
+}
+
+.payment-box {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 18px;
+  padding-top: 10px;
+  border-top: 1px solid #111;
+  font-size: 12px;
+}
+
+.payment-box p {
+  margin: 0 auto 0 0;
+  color: #12a53a;
+  font-weight: bold;
+}
+
+.payment-box button {
+  padding: 8px 12px;
+  border: 0;
+  background: #16c94f;
+  cursor: pointer;
+}
+
+/* On a phone, show one column so the text stays easy to read. */
+@media (max-width: 700px) {
+  .product-page {
+    flex-direction: column;
+    gap: 30px;
+    margin: 24px auto;
+  }
+
+  .product-picture,
+  .product-info {
+    width: 100%;
+  }
+
+  .product-picture img {
+    height: 480px;
+  }
+}
+
+/* ================ FOOTER ================ */
+.site-footer {
+  margin-top: auto;
+  padding-top: 20px;
+  padding-bottom: 50px;
+  background-color: #171717;
+  border-top: 1px solid #2b2b2b;
+}
+.footer-inner {
+  display: grid;
+  grid-template-columns: 90px 150px 150px 120px;
+  gap: 50px;
+  align-items: start;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: #fff;
+  font-size: 10px;
+  line-height: 18px;
+}
+.footer-logo img {
+  width: 70px;
+}
+.footer-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.footer-menu h2,
+.footer-social h2 {
+  margin: 0 0 5px;
+  font-size: 10px;
+  font-weight: bold;
+}
+.footer-menu a {
+  color: inherit;
+  text-decoration: none;
+}
+.footer-policy {
+  padding-top: 23px;
+}
+.footer-social div {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+}
+.footer-social {
+  text-align: center;
+}
+.footer-social a {
+  color: #fff;
+  font-size: 13px;
+  text-decoration: none;
+}
+.footer-menu a:hover,
+.footer-social a:hover {
+  color: var(--red);
+}
+@media (max-width: 760px) {
+  .site-footer {
+    padding: 25px 20px;
+  }
+  .footer-inner {
+    grid-template-columns: 70px 1fr;
+    gap: 20px;
+    justify-content: stretch;
+  }
+  .footer-menu {
+    grid-column: 1;
+  }
+  .footer-policy,
+  .footer-social {
+    grid-column: 2;
+  }
+  .footer-policy {
+    padding-top: 0;
+  }
+}
