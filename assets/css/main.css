@@ -63,7 +63,6 @@ nav a img {
 }
 .card img {
   height: 2000px;
-  object-fit: cover;
 }
 .btn {
   transition: 0.3s;
@@ -206,6 +205,10 @@ nav a img {
 }
 .product-info {
   padding: 13px 14px;
+}
+a {
+  text-decoration: none;
+  color: white;
 }
 .product-info h2 {
   margin: 0;

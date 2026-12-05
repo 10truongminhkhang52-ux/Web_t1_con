@@ -3,31 +3,98 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Register</title>
+    <title>Create account | T1 Official Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="../assets/css/reg.css" />
   </head>
   <body>
-    <div id="main">
-      <form id="form">
-        <h1>Register</h1>
-        <div class="infor">
-          <label for="email">Email</label>
-          <input type="email" placeholder="Email" />
-        </div>
-        <div class="infor">
-          <label for="password">Password</label>
-          <input type="password" placeholder="Password" />
-        </div>
-        <div class="infor">
-          <label for="password">Comform password</label>
-          <input type="password" placeholder="Comform password" />
-        </div>
-        <button class="btn">Register</button>
-        <div class="checkbox">
-          Have a account <a href="./login.html">Login</a>
-        </div>
-        <a href="./main.html">Back to home</a>
-      </form>
-    </div>
+    <main class="auth-page">
+      <section class="auth-card" aria-label="Create a T1 account">
+        <aside class="auth-visual">
+          <a class="brand" href="./main.html" aria-label="T1 Official Shop home"
+            >T1</a
+          ><a class="back-link" href="./main.html">← Back to shop</a>
+          <div class="visual-copy">
+            <p>T1 OFFICIAL SHOP</p>
+            <h1>Fuel your passion.<br />Join the team.</h1>
+            <span></span>
+          </div>
+        </aside>
+        <section class="auth-form-wrap">
+          <form id="registerForm" class="auth-form">
+            <p class="eyebrow">JOIN THE TEAM</p>
+            <h2>Create an account</h2>
+            <p class="intro">Create your account and stay close to T1.</p>
+            <div class="name-fields">
+              <div>
+                <label for="first-name">First name</label
+                ><input
+                  id="first-name"
+                  name="first-name"
+                  type="text"
+                  placeholder="First name"
+                  autocomplete="given-name"
+                  required
+                />
+              </div>
+              <div>
+                <label for="last-name">Last name</label
+                ><input
+                  id="last-name"
+                  name="last-name"
+                  type="text"
+                  placeholder="Last name"
+                  autocomplete="family-name"
+                  required
+                />
+              </div>
+            </div>
+            <label for="email">Email address</label
+            ><input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            /><label for="password">Password</label
+            ><input
+              id="password"
+              name="password"
+              type="password"
+              placeholder="Create a password"
+              autocomplete="new-password"
+              required
+            /><label for="confirm">Confirm password</label
+            ><input
+              id="confirm"
+              name="confirm"
+              type="password"
+              placeholder="Confirm your password"
+              autocomplete="new-password"
+              required
+            /><label class="check terms"
+              ><input type="checkbox" required />
+              <span
+                >I agree to the <a href="#">Terms &amp; Conditions</a></span
+              ></label
+            ><p id="msg" class="msg" role="alert" aria-live="polite"></p>
+            <button class="primary-button" type="submit">
+              Create account
+            </button>
+
+            <p class="switch-page">
+              Already have an account? <a href="./login.html">Sign in</a>
+            </p>
+          </form>
+        </section>
+      </section>
+    </main>
+    <script src="../assets/js/auth.js"></script>
   </body>
 </html>

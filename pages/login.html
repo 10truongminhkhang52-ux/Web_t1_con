@@ -3,27 +3,65 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Register</title>
+    <title>Login | T1 Official Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="../assets/css/login.css" />
   </head>
   <body>
-    <div id="main">
-      <form id="form">
-        <h1>Login</h1>
-        <div class="infor">
-          <label for="email">Email</label>
-          <input type="email" placeholder="email" />
-        </div>
-        <div class="infor">
-          <label for="password">Password</label>
-          <input type="password" placeholder="password" />
-        </div>
-        <button class="btn">Login</button>
-        <div class="checkbox">
-          Don't have account ! <a href="./reg.html">Register</a>
-        </div>
-        <a href="./main.html">Back to home</a>
-      </form>
-    </div>
+    <main class="auth-page">
+      <section class="auth-card" aria-label="T1 account sign in">
+        <aside class="auth-visual">
+          <a class="brand" href="./main.html" aria-label="T1 Official Shop home"
+            >T1</a
+          ><a class="back-link" href="./main.html">← Back to shop</a>
+          <div class="visual-copy">
+            <p>T1 OFFICIAL SHOP</p>
+            <h1>Own the moment.<br />Wear the legacy.</h1>
+            <span></span>
+          </div>
+        </aside>
+        <section class="auth-form-wrap">
+          <form id="loginForm" class="auth-form">
+            <p class="eyebrow">WELCOME BACK</p>
+            <h2>Sign in to T1</h2>
+            <p class="intro">Enter your details to continue shopping.</p>
+            <label for="email">Email address</label
+            ><input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            /><label for="password">Password</label
+            ><input
+              id="password"
+              name="password"
+              type="password"
+              placeholder="Enter your password"
+              autocomplete="current-password"
+              required
+            />
+            <div class="form-options">
+              <label class="check"
+                ><input type="checkbox" /> <span>Remember me</span></label
+              ><a href="#">Forgot password?</a>
+            </div>
+            <p id="msg" class="msg" role="alert" aria-live="polite"></p>
+            <button class="primary-button" type="submit">Sign in</button>
+
+            <p class="switch-page">
+              New to T1? <a href="./reg.html">Create an account</a>
+            </p>
+          </form>
+        </section>
+      </section>
+    </main>
+    <script src="../assets/js/auth.js"></script>
   </body>
 </html>

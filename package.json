@@ -1,0 +1,7 @@
+{
+  "name": "t1-official-shop",
+  "private": true,
+  "scripts": {
+    "dev:server": "json-server assets/js/db.json --port 3000"
+  }
+}

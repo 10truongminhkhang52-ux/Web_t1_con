@@ -1,0 +1,135 @@
+{
+  "categories": [
+    {
+      "id": "team-kit",
+      "name": "Team Kit"
+    },
+    {
+      "id": "collection",
+      "name": "Collection"
+    },
+    {
+      "id": "collaboration",
+      "name": "Collaboration"
+    },
+    {
+      "id": "sale",
+      "name": "Sale"
+    },
+    {
+      "id": "hidden-stock",
+      "name": "Hidden Stock"
+    }
+  ],
+  "users": [
+    {
+      "name": "khang ADMIN",
+      "email": "10.truongminhkhang5.2@gmail.com",
+      "password": "123456",
+      "id": "JvncybRsy8U"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "[LoL] 2026 International Jacket",
+      "price": 159000,
+      "currency": "₩",
+      "categoryId": "team-kit",
+      "image": "https://shop-t1.gg/web/product/small/202605/9ac9d24df14d3f89906ab2ca6cbbcc9c.png",
+      "description": "Official 2026 T1 International Jacket."
+    },
+    {
+      "id": "2",
+      "name": "[LoL] 2026 International Jersey",
+      "price": 129000,
+      "currency": "₩",
+      "categoryId": "team-kit",
+      "image": "https://shop-t1.gg/web/product/small/202601/23da12b027552355ef809767c74be226.png",
+      "description": "Official 2026 T1 International Jersey."
+    },
+    {
+      "id": "3",
+      "name": "[LoL] 2026 International DIY Kit",
+      "price": 10000,
+      "currency": "₩",
+      "categoryId": "team-kit",
+      "image": "https://shop-t1.gg/web/product/small/202603/17f3fde9d0aa84ef804e3704e8c4cf0d.jpg",
+      "description": "Customize your 2026 T1 kit with your favourite player name."
+    },
+    {
+      "id": "4",
+      "name": "[LoL] 2026 T1 Uniform Jacket Ver.2",
+      "price": 189000,
+      "currency": "₩",
+      "categoryId": "team-kit",
+      "image": "https://shop-t1.gg/web/product/small/202603/17f3fde9d0aa84ef804e3704e8c4cf0d.jpg",
+      "description": "A premium T1 uniform jacket for the 2026 season."
+    },
+    {
+      "id": "5",
+      "name": "T1 Black Logo Hoodie",
+      "price": 89000,
+      "currency": "₩",
+      "categoryId": "collection",
+      "image": "https://shop-t1.gg/web/product/small/202405/0897d7f5e82748edf7ae12f902df60d1.jpg",
+      "description": "Everyday fleece hoodie with an embroidered T1 logo."
+    },
+    {
+      "id": "6",
+      "name": "T1 Signature Ball Cap",
+      "price": 39000,
+      "currency": "₩",
+      "categoryId": "collection",
+      "image": "https://shop-t1.gg/web/product/small/202404/21a6df3af65166190cc7a24612db8f3d.jpg",
+      "description": "Adjustable cap finished with T1 signature branding."
+    },
+    {
+      "id": "7",
+      "name": "T1 x Nike Windrunner Jacket",
+      "price": 149000,
+      "currency": "₩",
+      "categoryId": "collaboration",
+      "image": "https://shop-t1.gg/web/product/small/202403/1b2dc39d6c81fd40a51a5b0b47872604.jpg",
+      "description": "A lightweight windrunner from the T1 x Nike collaboration."
+    },
+    {
+      "id": "8",
+      "name": "T1 x Faker Desk Mat",
+      "price": 49000,
+      "currency": "₩",
+      "categoryId": "collaboration",
+      "image": "https://shop-t1.gg/web/product/small/202410/6f6d0699504c5f8e60a4b42d3f2c8ec8.jpg",
+      "description": "Limited desk mat inspired by Faker's legacy."
+    },
+    {
+      "id": "9",
+      "name": "2025 T1 Uniform Jersey",
+      "price": 79000,
+      "originalPrice": 119000,
+      "currency": "₩",
+      "categoryId": "sale",
+      "image": "https://shop-t1.gg/web/product/small/202501/9d8ebadad3d30bcdfc56cc45e5c33f79.png",
+      "description": "Last season's official jersey at a special price."
+    },
+    {
+      "id": "10",
+      "name": "T1 World Championship Keyring",
+      "price": 12000,
+      "currency": "₩",
+      "categoryId": "sale",
+      "image": "https://shop-t1.gg/web/product/small/202411/1c92d5e7a9ccd9b5f4b2bff7ba0ed2cc.jpg",
+      "description": "Collectible keyring commemorating T1's championship run."
+    },
+    {
+      "id": "11",
+      "name": "T1 2024 Worlds Jacket",
+      "price": 219000,
+      "currency": "₩",
+      "categoryId": "hidden-stock",
+      "image": "https://shop-t1.gg/web/product/small/202411/35dcd5427271434bb234e0e342211558.jpg",
+      "description": "A small restock of the 2024 World Championship jacket."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

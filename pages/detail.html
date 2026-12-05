@@ -48,81 +48,11 @@
         </div>
       </nav>
     </header>
-    <script>
-      function Mua(tenSanPham) {
-        alert(
-          "🎉 Bạn đã thanh toán thành công:\n\n" +
-            tenSanPham +
-            "\n\nCảm ơn bạn đã ủng hộ T1 Shop!",
-        );
-      }
-    </script>
-    <script>
-      function Them(tenSanPham) {
-        alert(
-          "🎉 Bạn đã thêm vào giỏ hàng thành công:\n\n" +
-            tenSanPham +
-            "\n\nCảm ơn bạn đã ủng hộ T1 Shop!",
-        );
-      }
-    </script>
-    <!-- The page has two simple columns: picture on the left, product info on the right. -->
-    <main class="product-page">
-      <section class="product-picture">
-        <img
-          src="https://shop-t1.gg/web/product/small/202605/9ac9d24df14d3f89906ab2ca6cbbcc9c.png"
-          alt="2026 International Jacket"
-        />
-      </section>
-
-      <section class="product-info">
-        <div class="title-row">
-          <h1>2026 International Jacket</h1>
-          <span class="icons">♡ </span>
-        </div>
-
-        <h2>159,000₩</h2>
-
-        <div class="line"></div>
-
-        <div class="option-row">
-          <span>2026 International Jacket</span>
-          <div class="quantity">
-            <button>-</button>
-            <span>1</span>
-            <button>+</button>
-          </div>
-          <strong>159,000₩</strong>
-        </div>
-
-        <div class="line"></div>
-
-        <div class="total-row">
-          <strong>TOTAL</strong>
-          <b>159,000₩</b>
-        </div>
-
-        <div class="buttons">
-          <button onclick="Mua('2026 International Jacket')" class="buy-button">
-            Buy now
-          </button>
-          <button
-            onclick="Them('2026 International Jacket')"
-            class="cart-button"
-          >
-            Add to cart
-          </button>
-        </div>
-
-        <!-- These buttons are only examples. They do not connect to payment services. -->
-        <div class="payment-box">
-          <p>Easy payment</p>
-          <button>Pay</button>
-          <button>kakao pay</button>
-        </div>
-      </section>
+    <main id="productDetail" class="product-page" aria-live="polite">
+      <p>Loading product…</p>
     </main>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/product-detail.js"></script>
 
   <footer class="site-footer">
     <div class="footer-inner">

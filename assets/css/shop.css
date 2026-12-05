@@ -124,6 +124,7 @@ nav a img {
   line-height: 1;
   text-decoration: none;
   text-transform: uppercase;
+  cursor: pointer;
   transition:
     background-color 0.2s ease,
     transform 0.2s ease;
@@ -172,6 +173,11 @@ nav a img {
   background: var(--panel);
   border-left: 3px solid var(--page);
 }
+.product-link {
+  display: contents;
+  color: inherit;
+  text-decoration: none;
+}
 .product-image {
   display: flex;
   align-items: center;
@@ -209,6 +215,18 @@ a {
   margin: 8px 0 0;
   font-size: 16px;
   font-weight: 700;
+}
+.product-info del {
+  margin-left: 6px;
+  color: #9b9b9b;
+  font-size: 13px;
+  font-weight: 500;
+}
+.shop-status {
+  min-height: 220px;
+  padding: 70px 24px;
+  color: #d8d8d8;
+  text-align: center;
 }
 .product-collection {
   margin-bottom: 0;
